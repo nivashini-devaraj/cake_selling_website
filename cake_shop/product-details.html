@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!--Font Family: ROBOTO-->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+   
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+        <div class="welcomebar">
+            <p>Welcome to our shop. Kindly note, currently we delivery to all location!. Thank you for your love and support.</p>
+        </div>
+
+        <nav class="navbar navbar-expand-lg nav-background">
+        <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="">
+            <img src="images/logo.png" class="me-2 logo-image" alt="Logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">  
+            <ul class="navbar-nav w-100">
+                <li class="nav-item flex-fill text-center"><a class="nav-link active" href="index.html">Products</a></li>            
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="specialcakes.html">Special Cakes</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="snack-items.html">Snacks</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="contact.html">Contact Us</a></li>
+
+                <li class="nav-item flex-fill text-center">
+                    <form class="nav-link searchbar">
+                        <input class="form-control me-2 " type="search" placeholder="Search">
+                        <img src="images/Search.png" alt="Search" style="height: 20px;" class="absolute_position_img">         
+                    </form> 
+                </li>
+
+                <li class="nav-item flex-fill text-center"><a class="nav-link login-nav" href="sigin.html">
+                    <img src="images/user.png">
+                </a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link login-nav" href="cart.html">
+                    <img src="images/Add Shopping Cart.png">
+                </a></li>
+            </ul>
+        </div>
+        </div>        
+        </nav>
+
+
+
+    <div class="page-headding">
+        <div>
+            <h3>Product Details</h3>
+        </div>
+        <div class="underline-design">   
+            <div class="horizontal-line"> </div>
+            <div class="diamond"></div>
+            <div class="horizontal-line"> </div>
+        </div>
+    </div>
+
+    <div class="product-details-mainwrapper">
+        <div class="product-details-item">
+            <img src="images/CAKE F5.jpg" style="width: 100%;">
+            <h5>Reviews</h5>
+            <div class="review-container borderbottom">            
+                <div class="review-container1"> 
+                    <img src="images/Star.png">
+                    <img src="images/Star.png">
+                    <img src="images/Star.png">
+                    <img src="images/Star.png">
+                    <img src="images/Star.png">
+                </div>
+                <p>0 Reviews / Write a Review</p>
+            </div>
+        </div>
+        <div class="product-details-item">
+            <h2>White Forest Cake</h2>
+            <div class="item2-innerflex">
+                <img src="images/loc.png">
+                <p>Same Day Delivery</p>
+            </div>
+            <div class="preparation-container">
+                <p>Min Preparation Time : 6 Hours</p>
+            </div>
+            <h4 class="red-text">Rs.800</h4>
+            <label for="weight">Weight</label>
+            <select name="weight">
+                <option>1Kg (Round)</option>
+            </select>
+            <label for="message">Message On The Cake</label>
+            <textarea placeholder="Message" name="message"></textarea>
+            <div class="btn-container">
+                <button type="button" class="cart-btn" 
+                        onclick="addtocart({id: 5, name: 'Cheese Cake', cost: 750, image: 'images/CAKE F4.jpg'});">Add to cart</button>
+                        <a href="cart.html" class="cart-btn">Buy Now</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="mt-3">
+        <h3 class="borderbottom">Related Items</h3>
+        <div class="related-container">
+            <img src="images/50 cake.jpg">
+            <img src="images/dll cake2.jpg">
+            <img src="images/bd cake1.jpg">
+            <img src="images/anni cake.jpg">
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer_gridcontainer">
+            <div class="footerlogo">
+                <img src="images/logo.png">
+            </div>
+            <div class="footerlinks">
+                <h4>ONLINE SHOPPING</h4>
+                <a href="">Home</a>
+                <a href="">Products</a>
+                <a href="">About Us</a>
+                <a href="">Special Cake</a>
+                <a href="">Snacks</a>
+                <a href="">Contact</a>
+            </div>
+            <div class="footerlinks">
+                <h4>USEFUL LINKS</h4>
+                <a href="">T&C</a>
+                <a href="">Booking</a>
+                <a href="">Cancellation</a>
+                <a href="">Privacy Policy</a>
+                <a href="">Return / Refunds</a>
+                <a href="">Payments</a>
+            </div>
+            <div class="footerlinks">
+                <h4>CONTACT US</h4>
+                <div class="contact-inner-container">
+                    <img src="images/Location.png">
+                    <p>Manek Ratna
+                        3rd Floor, Block No. 304,
+                        Ryna Arcade, Zakeria Road, Malad (West),
+                        Maharashtra, Mumbai, Pincode : 400064
+                    </p>
+                </div>
+                <div class="contact-inner-container">
+                    <img src="images/Phone.png">
+                    <p>+91 8879438031</p>
+                </div>
+                <div class="contact-inner-container">
+                    <img src="images/Email.png">
+                    <p>info@cakeshop.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-horizontal-line"></div>
+        <div class="copyright-container">
+            <p>&copy; 2021-2025 www.cakeshop.com All rights reserved.</p>
+            <div class="social-media-container">
+                <a href="https://www.facebook.com/" target="_blank"><img class="socialicon" src="images/Facebook.png" alt="Meta"></a>
+                <a href="https://www.instagram.com/" target="_blank" ><img class="socialicon" src="images/Instagram Circle.png" alt="Instagram"></a>
+                <a href="https://www.whatsapp.com/" target="_blank" ><img class="socialicon" src="images/WhatsApp.png" alt="Whatsapp"></a>
+            </div>
+        </div>
+        
+    </footer>
+
+
+
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <!--Font Family: ROBOTO-->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+   
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+      <div class="welcomebar">
+            <p>Welcome to our shop. Kindly note, currently we delivery to all location!. Thank you for your love and support.</p>
+        </div>
+
+        <nav class="navbar navbar-expand-lg nav-background">
+        <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="">
+            <img src="images/logo.png" class="me-2 logo-image" alt="Logo">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation" >
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarNav">  
+            <ul class="navbar-nav w-100">
+                <li class="nav-item flex-fill text-center"><a class="nav-link active" href="index.html">Products</a></li>            
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="about.html">About Us</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="specialcakes.html">Special Cakes</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="snack-items.html">Snacks</a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link" href="contact.html">Contact Us</a></li>
+
+                <li class="nav-item flex-fill text-center">
+                    <form class="nav-link searchbar">
+                        <input class="form-control me-2 " type="search" placeholder="Search">
+                        <img src="images/Search.png" alt="Search" style="height: 20px;" class="absolute_position_img">         
+                    </form> 
+                </li>
+
+                <li class="nav-item flex-fill text-center"><a class="nav-link login-nav" href="sigin.html">
+                    <img src="images/user.png">
+                </a></li>
+                <li class="nav-item flex-fill text-center"><a class="nav-link login-nav" href="cart.html">
+                    <img src="images/Add Shopping Cart.png">
+                </a></li>
+            </ul>
+        </div>
+        </div>        
+        </nav>
+
+
+   
+
+    <div class="specialcake-main-wrapper">
+        <div class="cakes-filter-container">
+            <h6 class="cakes-filter-containerh6-first">Special Cakes</h6>
+            <p>Birthday Cakes</p>
+            <p>Anniversary Cake</p>
+            <p>Kids Designer Cake</p>
+            <h6 class="cakes-filter-containerh6">Time Slot</h6>
+
+            <div class="checkbox-container"> 
+            <input type="checkbox">
+            <label for ="f1"> Same Day Delivery </label> 
+        </div>     <div class="checkbox-container">  <input type="checkbox"> <label for ="f1"> 3 Hours Delivery </label> </div>
+            <div class="checkbox-container"><input type="checkbox"> <label for ="f1"> 5 Hours Delivery </label> </div>
+            <div class="checkbox-container"><input type="checkbox"> <label for ="f1"> Next Day Delivery </label> </div>
+
+            <h6>Flavours</h6>
+            <div class="checkbox-container">  
+                <input type="checkbox" name="f1"> <label for ="f1">Blackforest  </label>
+            </div>     
+            <div class="checkbox-container">   
+                <input type="checkbox" name="f1"> <label for ="f1"> Butterscotch </label>
+            </div>     
+            <div class="checkbox-container">  
+                <input type="checkbox" name="f1"><label for ="f1">  Blueberry</label>
+            </div>     
+            <div class="checkbox-container">  
+                <input type="checkbox" name="f1"> <label for ="f1"> Choco Truffle</label>
+            </div>     
+            <div class="checkbox-container">  
+                <input type="checkbox" name="f1"><label for ="f1">  Pineapple</label>
+            </div>     
+            <div class="checkbox-container">  
+                <input type="checkbox" name="f1"> <label for ="f1"> Vanilla</label>
+            </div>     
+            <div class="checkbox-container">  
+                <input type="checkbox" name="f1"> <label for ="f1"> Strawberry</label>
+            </div>    
+            <div class="checkbox-container">  
+                <input type="checkbox" name="f1"><label for ="f1">  White Forest</label>
+            </div>     
+            <div class="checkbox-container">  
+                <input type="checkbox" name="f1"> <label for ="f1"> Black Forest</label>
+            </div>
+        </div>
+        <div>
+            <div class="page-headding">
+                <div>
+                    <h3>Speciality Cakes</h3>
+                </div>
+                <div class="underline-design">   
+                    <div class="horizontal-line"> </div>
+                    <div class="diamond"></div>
+                    <div class="horizontal-line"> </div>
+                </div>
+            </div>
+            <div class="cake-list-container">                
+                <img src="images/bd cake.jpg">
+                <img src="images/anni cake.jpg">
+                <img src="images/car cake.jpg">                
+            </div>
+            <div class="cake-list-container"> 
+                <div class="cake-card">
+                    <img src="images/bd cake1.jpg">
+                    <p>White Forest</p>
+                    <div class="cake-card-innerflex">
+                        <p>Rs.750/-</p>
+                        <button type="button" class="cart-btn" 
+                        onclick="addtocart({id: 1, name: 'White Forest', cost: 750, image: 'images/bd cake1.jpg'});">Add to cart</button>
+                    </div>
+                </div>
+                <div class="cake-card">
+                    <img src="images/bd cake2.jpg">
+                    <p>Blueberry Cake</p>
+                    <div class="cake-card-innerflex">
+                        <p>Rs.800</p>
+                        <button type="button" class="cart-btn" 
+                        onclick="addtocart({id: 2, name: 'Blueberry Cake', cost: 590, image: 'images/bd cake2.jpg'});">Add to cart</button>
+                    </div>
+                </div>
+                <div class="cake-card">
+                    <img src="images/bd cake3.jpg">
+                    <p>Brownies</p>
+                    <div class="cake-card-innerflex">
+                        <p>Rs.850</p>
+                        <button type="button" class="cart-btn" 
+                        onclick="addtocart({id: 3, name: 'Brownies', cost: 850, image: 'images/bd cake3.jpg'});">Add to cart</button>
+                    </div>
+                </div>
+                <div class="cake-card">
+                    <img src="images/CAKE F1.jpg">
+                    <p>Choco Cake</p>
+                    <div class="cake-card-innerflex">
+                        <p>Rs.800</p>
+                        <button type="button" class="cart-btn" 
+                        onclick="addtocart({id: 4, name: 'Choco Cake', cost: 800, image: 'images/CAKE F1.jpg'});">Add to cart</button>
+                    </div>
+                </div>
+                <div class="cake-card">
+                    <img src="images/CAKE F4.jpg">
+                    <p>Cheese Cake</p>
+                    <div class="cake-card-innerflex">
+                        <p>Rs.750</p>
+                        <button type="button" class="cart-btn" 
+                        onclick="addtocart({id: 5, name: 'Cheese Cake', cost: 750, image: 'images/CAKE F4.jpg'});">Add to cart</button>
+                    </div>
+                </div>
+                <div class="cake-card">
+                    <a href="product-details.html">
+                        <img src="images/CAKE F5.jpg">
+                    </a>
+                    <p>White Forest</p>
+                    <div class="cake-card-innerflex">
+                        <p>Rs.800</p>
+                        <button type="button" class="cart-btn" 
+                        onclick="addtocart({id: 6, name: 'White Forest', cost: 800, image: 'images/CAKE F5.jpg'});">Add to cart</button>
+                    </div>
+                </div>               
+            </div>
+        </div>
+    </div>
+
+    <div id="cartModal" class="modal">
+    <div class="modal-content">
+        <div class="modalbody">
+            <img src="images/Add Shopping Cart.png">
+            <p>Item added to cart!</p>
+        </div>        
+    </div>
+    </div>
+
+     <footer>
+        <div class="footer_gridcontainer">
+            <div class="footerlogo">
+                <img src="images/logo.png">
+            </div>
+            <div class="footerlinks">
+                <h4>ONLINE SHOPPING</h4>
+                <a href="">Home</a>
+                <a href="">Products</a>
+                <a href="">About Us</a>
+                <a href="">Special Cake</a>
+                <a href="">Snacks</a>
+                <a href="">Contact</a>
+            </div>
+            <div class="footerlinks">
+                <h4>USEFUL LINKS</h4>
+                <a href="">T&C</a>
+                <a href="">Booking</a>
+                <a href="">Cancellation</a>
+                <a href="">Privacy Policy</a>
+                <a href="">Return / Refunds</a>
+                <a href="">Payments</a>
+            </div>
+            <div class="footerlinks">
+                <h4>CONTACT US</h4>
+                <div class="contact-inner-container">
+                    <img src="images/Location.png">
+                    <p>Manek Ratna
+                        3rd Floor, Block No. 304,
+                        Ryna Arcade, Zakeria Road, Malad (West),
+                        Maharashtra, Mumbai, Pincode : 400064
+                    </p>
+                </div>
+                <div class="contact-inner-container">
+                    <img src="images/Phone.png">
+                    <p>+91 8879438031</p>
+                </div>
+                <div class="contact-inner-container">
+                    <img src="images/Email.png">
+                    <p>info@cakeshop.com</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-horizontal-line"></div>
+        <div class="copyright-container">
+            <p>&copy; 2021-2025 www.cakeshop.com All rights reserved.</p>
+            <div class="social-media-container">
+                <a href="https://www.facebook.com/" target="_blank"><img class="socialicon" src="images/Facebook.png" alt="Meta"></a>
+                <a href="https://www.instagram.com/" target="_blank" ><img class="socialicon" src="images/Instagram Circle.png" alt="Instagram"></a>
+                <a href="https://www.whatsapp.com/" target="_blank" ><img class="socialicon" src="images/WhatsApp.png" alt="Whatsapp"></a>
+            </div>
+        </div>
+        
+    </footer>
+
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>
